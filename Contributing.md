@@ -70,7 +70,7 @@ restart it.
 - **No `unwrap`, `expect` or `panic!` in library code.** The workspace lints warn about them; test
   modules may opt out.
 - **Every public item documented** — `missing_docs` is a workspace lint.
-- **Keep the boundaries** described in [Architecture](Architecture.md): no Dioxus in
+- **Keep the boundaries** described in [Architecture](Architecture): no Dioxus in
   `datagrid-core`, no `web-sys` in `dioxus-datagrid`, no logic in the registry components, no
   hard-coded colours.
 - **Small, single-subject commits** in [Conventional Commits](https://www.conventionalcommits.org/)
@@ -87,7 +87,7 @@ done) and [`docs/ROADMAP.md`](https://github.com/dioxus-datagrid/dioxus-datagrid
 (7–15, then 1.0) are worked strictly in order, and a phase is finished only when all of its
 acceptance criteria hold — each one is a named, runnable test, not a judgement call. Each phase ends
 with a summary: what was built, where it deviated, what is still open. See
-[Roadmap](Roadmap.md) for the phases in English.
+[Roadmap](Roadmap) for the phases in English.
 
 ## What CI checks
 
@@ -105,4 +105,4 @@ with a summary: what was built, where it deviated, what is still open. See
 | | dx components add (crates.io) | What a user really gets: the component on `main`, built against the **published** crates |
 
 That last job is expected to fail after a phase that binds the components to new crate APIs, and
-going green again is what the [release process](Release-Process.md) is for.
+going green again is what the [release process](Release-Process) is for.

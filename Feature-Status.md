@@ -4,7 +4,7 @@ What the grid does today, area by area, and what is not there yet. The state is 
 **0.8.0**, which ended Phase 10 with grouping and aggregates.
 
 The comparison is against the Syncfusion Blazor DataGrid, which is the yardstick the
-[roadmap](Roadmap.md) uses. "Planned" names the phase that will close the gap;
+[roadmap](Roadmap) uses. "Planned" names the phase that will close the gap;
 "not a goal" means we decided against it, with the reason in the roadmap.
 
 ## Data

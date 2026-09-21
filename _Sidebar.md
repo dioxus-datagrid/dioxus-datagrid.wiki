@@ -1,11 +1,11 @@
 **dioxus-datagrid**
 
-- [Home](Home.md)
-- [Feature status](Feature-Status.md)
-- [Architecture](Architecture.md)
-- [Roadmap](Roadmap.md)
-- [Contributing](Contributing.md)
-- [Release process](Release-Process.md)
+- [Home](Home)
+- [Feature status](Feature-Status)
+- [Architecture](Architecture)
+- [Roadmap](Roadmap)
+- [Contributing](Contributing)
+- [Release process](Release-Process)
 
 ---
 

@@ -12,7 +12,7 @@ against rows in memory or against a server.
 |---|---|
 | Latest release | **0.8.0** — grouping and aggregates (crates.io, docs.rs) |
 | Next | Phase 11 — column layout: order, pinning, multi-level headers, column menu |
-| Long game | [Roadmap to 1.0](Roadmap.md) — parity with the Syncfusion Blazor DataGrid on the features people actually use |
+| Long game | [Roadmap to 1.0](Roadmap) — parity with the Syncfusion Blazor DataGrid on the features people actually use |
 
 Every phase ends in a release, so you can stop on any version and have something whole.
 
@@ -22,10 +22,10 @@ Every phase ends in a release, so you can stop on any version and have something
   for installation and a first grid, then the component's own
   [`docs.md`](https://github.com/dioxus-datagrid/dioxus-datagrid/blob/main/registry/data_grid/docs.md)
   for every prop and column option.
-- **What it can do today** → [Feature status](Feature-Status.md), area by area, with the gaps named.
-- **How it is built** → [Architecture](Architecture.md): the four layers, the boundaries between
+- **What it can do today** → [Feature status](Feature-Status), area by area, with the gaps named.
+- **How it is built** → [Architecture](Architecture): the four layers, the boundaries between
   them, and what happens between a keystroke and a rendered row.
-- **Working on it** → [Contributing](Contributing.md) and [Release process](Release-Process.md).
+- **Working on it** → [Contributing](Contributing) and [Release process](Release-Process).
 
 ## The shape of it in one screen
 

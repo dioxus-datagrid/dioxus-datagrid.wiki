@@ -41,7 +41,7 @@ Roughly 20–30 sessions to 1.0, at the pace the phases so far have taken.
 Four of them were taken before Phase 7, because reworking them later would have cost more than they
 were worth:
 
-- **One typed value per column** instead of a closure per concern — see [Architecture](Architecture.md).
+- **One typed value per column** instead of a closure per concern — see [Architecture](Architecture).
 - **The view as a list of row kinds**, which grouping, detail rows and aggregate rows all need. The
   largest single rewrite in the plan, done as its own step before the first group existed.
 - **The registry component becomes a family**: `data_grid` stays the entry point and is extended by
